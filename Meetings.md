@@ -25,3 +25,7 @@ the cluster is pretty bare at the moment so if we need postgresql or something l
 We also need to start working on an idea for the interface
 
 we have another meeting with rob/ops team on Thursday to go over what we have come up with and if we have any more questions after our research 
+
+# 15/09/25 - Hayden and Sophie
+
+Hayden has suggested that we use flask and jinja to run our website with will help us create a simple website to start off with. For the next few days we will look into how it works and what's the best way to utilize it. 
