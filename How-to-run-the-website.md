@@ -15,11 +15,19 @@ that will create the environment
 
 this will enter it, you will know you are in the environment when it starts with (venv)
 
-## Install flask 
+## Install the requirements.txt 
 
 while in the venv
 
-`pip install flask`
+`pip install -r requirements.txt`
+
+this has all the necessary installs you'll need 
+
+if you ever install extra stuff run 
+
+`pip freeze > requirements.txt`
+
+to update it 
 
 ## Run the website
 `python app.py`
