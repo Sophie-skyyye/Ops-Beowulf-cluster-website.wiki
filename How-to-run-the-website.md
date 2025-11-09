@@ -1,40 +1,46 @@
-# How to run the website/set up flask
+# Run the Flask application locally
 
-## Clone 
-You will obviously need to clone the repo so go do that.
+**Prerequisites:** Python 3.10+ on PATH (`python --version` / `python3 --version`)
 
-## Set up python environment 
+**Clone:**
+    Firstly clone the repo into your desired location
 
-In the vscode terminal (gitbash) run:
+<br>
 
-`python -m venv venv`
+**Create venv (choose your shell):**
+- **Bash (macOS/Linux/Git Bash)**  
+    python3 -m venv venv || python -m venv venv
 
-that will create the environment 
+- **PowerShell (Windows)**  
+    python -m venv venv
 
-`source venv/Scripts/activate`
+- **cmd (Windows)**  
+    python -m venv venv
 
-this will enter it, you will know you are in the environment when it starts with (venv)
+<br>
 
-## Install the requirements.txt 
+**Activate venv (choose your shell):**
+- **Bash**  
+    source venv/bin/activate
 
-while in the venv
+- **PowerShell** 
+    .\venv\Scripts\Activate.ps1
 
-`pip install -r requirements.txt`
+- **cmd**  
+    venv\Scripts\activate.bat
 
-this has all the necessary installs you'll need 
+<br>
 
-if you ever install extra stuff run 
+**Install dependencies (once venv is active):**
+    pip install -r requirements.txt
+    # (Optional) upgrade pip: python -m pip install --upgrade pip
 
-`pip freeze > requirements.txt`
 
-to update it 
+**Run the app:**
 
-## Run the website
-`python app.py`
+    python app.py
+    App URL: http://127.0.0.1:5000
 
-will start the website on port 5000 
+<br>
 
-# Important Notes
-
-You will need to follow this very time you are cloning the repo onto a new pc. 
-The venv file does not upload to git as it can end up being a huge file. 
+**Notes:** Don’t commit `venv/`. After adding deps, run `pip freeze > requirements.txt`. Add `.env` to `.gitignore` if it contains secrets.
