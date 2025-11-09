@@ -42,7 +42,7 @@ We reviewed the upload page progress and tested file uploads on the Flask server
 # 16/10/25 – Sophie and Tylor
 
 Tylor asked if there was anything he could help us with and we discussed adding a header. I started working on the login and register functions. I am also going to look into how Flask has a built in authentication and how it could be linked to our existing pages. Homepage was merged to staging
-update: Had a meeting with rob and showed him the website in its current sate. He seemed quite happy with the progress. He also gave some feedback, he said that users might want an ETA on when there jobs would be started/finished.
+* Update: Had a meeting with rob and showed him the website in its current sate. He seemed quite happy with the progress. He also gave some feedback, he said that users might want an ETA on when there jobs would be started/finished.
 
 # 03/11/25 – Sophie 
 
